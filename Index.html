@@ -2,10 +2,11 @@
 <html lang="ru" class="dark">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>𖥔 ࣪˖ Аниме Флуд | Официальный портал 𝅄۫⊹</title>
+    <meta name="claude:search" content="Сайт аниме-флуда: правила чата с наказаниями, список администрации, норма сообщений и таймер до еженедельной чистки, шаблоны анкет для вступления и на админа. Тёмная тема в синих и голубых тонах, похоже на портал Telegram-чата.">
     <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
     <!-- Google Fonts: Montserrat, Inter, JetBrains Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -73,7 +74,8 @@ main .glass-card:hover{border-color:rgba(0,210,255,.4);box-shadow:none;transform
 .page-head{max-width:44rem}
 .page-head h1{font-family:var(--disp);font-weight:600;font-size:clamp(1.65rem,5.6vw,3rem);line-height:1.12;letter-spacing:-.02em;color:#fff}
 .page-head p{margin-top:.9rem;color:var(--muted);max-width:38rem}
-.page-section{animation:fadeIn .25s ease-out both}
+.page-section{display:none}
+.page-section.active{display:block;animation:fadeIn .25s ease-out both}
 @keyframes fadeIn{from{opacity:0}to{opacity:1}}
 
 /* правила: реестр, цвет полоски = строгость наказания */
@@ -104,6 +106,13 @@ main .glass-card:hover{border-color:rgba(0,210,255,.4);box-shadow:none;transform
 #page-forms .max-w-2xl{margin-left:0}
 #page-forms .flex.justify-center{justify-content:flex-start}
 
+.tag-chip{display:inline-block;margin-top:.5rem;font-family:'JetBrains Mono',monospace;font-size:.8rem;font-weight:500;color:var(--cyan);border-bottom:1px solid rgba(0,210,255,.35);transition:border-color .2s}
+.tag-chip:hover{border-color:var(--cyan)}
+.egg{position:fixed;inset:0;z-index:60;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(5,7,13,.82)}
+.egg.show{display:flex}
+.egg-box{width:min(420px,100%);padding:28px;text-align:center;background:#0a152e;border:1px solid rgba(0,210,255,.5);border-radius:20px}
+.egg-box h3{font-family:var(--disp);font-weight:600;font-size:1.15rem;color:#fff;margin-bottom:.6rem}
+.egg-box p{color:#b9c7da;margin-bottom:1.4rem;white-space:pre-line}
 ::-webkit-scrollbar{width:8px}::-webkit-scrollbar-track{background:#05070d}
 ::-webkit-scrollbar-thumb{background:#0f2952;border-radius:9999px;border:2px solid #05070d}
 ::-webkit-scrollbar-thumb:hover{background:var(--cyan)}
@@ -197,17 +206,14 @@ main .glass-card:hover{border-color:rgba(0,210,255,.4);box-shadow:none;transform
                             ВЛАДЕЛЕЦ
                         </div>
                         <div class="flex items-center gap-4 mt-2">
-                            <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-cyan-400 via-sky-500 to-blue-800 p-[2px] shrink-0">
-                                <div class="w-full h-full bg-abyss rounded-[14px] flex items-center justify-center text-2xl">
-                                    Х
-                                </div>
-                            </div>
+                            <div data-egg-tag="@I69pizl" class="w-16 h-16 rounded-2xl bg-gradient-to-br from-cyan-400 via-sky-500 to-blue-800 p-[2px] shrink-0"><div class="w-full h-full bg-abyss rounded-[14px] flex items-center justify-center text-2xl select-none">Х</div></div>
                             <div>
                                 <div class="text-xs font-mono text-cyan-400 uppercase tracking-wider">Главный влд</div>
                                 <h3 class="font-display font-extrabold text-xl text-white mt-0.5">
                                     химена ^.,.^~
                                 </h3>
                                 <p class="text-xs text-slate-400 mt-1">Принимает анкеты на админку</p>
+<a href="https://t.me/I69pizl" target="_blank" rel="noopener noreferrer" class="tag-chip">@I69pizl</a>
                             </div>
                         </div>
                     </div>
@@ -218,17 +224,14 @@ main .glass-card:hover{border-color:rgba(0,210,255,.4);box-shadow:none;transform
                             МЛ. АДМИН
                         </div>
                         <div class="flex items-center gap-4 mt-2">
-                            <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-sky-400 to-indigo-800 p-[2px] shrink-0">
-                                <div class="w-full h-full bg-abyss rounded-[14px] flex items-center justify-center text-2xl">
-                                    М
-                                </div>
-                            </div>
+                            <div data-egg-tag="@internSania" class="w-16 h-16 rounded-2xl bg-gradient-to-br from-sky-400 to-indigo-800 p-[2px] shrink-0"><div class="w-full h-full bg-abyss rounded-[14px] flex items-center justify-center text-2xl select-none">М</div></div>
                             <div>
                                 <div class="text-xs font-mono text-sky-400 uppercase tracking-wider">Администрация</div>
                                 <h3 class="font-display font-extrabold text-xl text-white mt-0.5">
                                     мао мао
                                 </h3>
                                 <p class="text-xs text-slate-400 mt-1">Порядок, интерактивы и актив</p>
+<a href="https://t.me/internSania" target="_blank" rel="noopener noreferrer" class="tag-chip">@internSania</a>
                             </div>
                         </div>
                     </div>
@@ -559,6 +562,14 @@ main .glass-card:hover{border-color:rgba(0,210,255,.4);box-shadow:none;transform
         </div>
     </footer>
 
+    <div id="egg" class="egg" role="dialog" aria-modal="true" aria-labelledby="eggTitle">
+        <div class="egg-box">
+            <h3 id="eggTitle"></h3>
+            <p id="eggText"></p>
+            <button id="eggClose" type="button" class="btn-cyber px-5 py-2.5 text-sm">Закрыть</button>
+        </div>
+    </div>
+
     <!-- Всплывающее уведомление (Toast) при копировании -->
     <div id="copy-toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 translate-y-4 transition-all duration-300">
         <div class="px-5 py-3 rounded-2xl bg-gradient-to-r from-cyan-500 to-blue-600 text-abyss font-display font-bold text-sm shadow-xl shadow-cyan-500/30 flex items-center gap-2">
@@ -568,6 +579,50 @@ main .glass-card:hover{border-color:rgba(0,210,255,.4);box-shadow:none;transform
     </div>
 
     <script>
+        /* =====================================================
+           ПАСХАЛКИ
+           Нажми clicks раз подряд на аватарку человека с этим тегом,
+           и появится окно с твоим текстом. Добавляй сколько угодно.
+           Теги: @I69pizl (влд), @internSania (мл. админ).
+
+           Пример (убери // перед строкой):
+           { tag: "@I69pizl", clicks: 5, title: "Пасхалка найдена", text: "Твой текст" },
+           ===================================================== */
+        const EASTER_EGGS = [
+            // { tag: "@I69pizl", clicks: 5, title: "Пасхалка найдена", text: "Твой текст" },
+            // { tag: "@internSania", clicks: 5, title: "Пасхалка найдена", text: "Твой текст" },
+        ];
+
+        const eggClicks = {};
+        function openEgg(egg) {
+            document.getElementById('eggTitle').textContent = egg.title || 'Пасхалка найдена';
+            document.getElementById('eggText').textContent = egg.text || '';
+            document.getElementById('egg').classList.add('show');
+            try {
+                const ctx = new (window.AudioContext || window.webkitAudioContext)();
+                [[660, 0], [880, .09], [1175, .18]].forEach(([f, d]) => {
+                    const o = ctx.createOscillator(), g = ctx.createGain();
+                    o.frequency.value = f; g.gain.value = .045;
+                    g.gain.exponentialRampToValueAtTime(.0001, ctx.currentTime + d + .2);
+                    o.connect(g); g.connect(ctx.destination);
+                    o.start(ctx.currentTime + d); o.stop(ctx.currentTime + d + .2);
+                });
+            } catch (_) { /* звук необязателен */ }
+        }
+        document.addEventListener('click', (e) => {
+            const closeEgg = () => document.getElementById('egg').classList.remove('show');
+            if (e.target.id === 'egg' || e.target.id === 'eggClose') return closeEgg();
+            const el = e.target.closest('[data-egg-tag]');
+            if (!el) return;
+            const egg = EASTER_EGGS.find(x => x.tag === el.dataset.eggTag);
+            if (!egg) return;
+            eggClicks[egg.tag] = (eggClicks[egg.tag] || 0) + 1;
+            if (eggClicks[egg.tag] >= (egg.clicks || 5)) { eggClicks[egg.tag] = 0; openEgg(egg); }
+        });
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') document.getElementById('egg').classList.remove('show');
+        });
+
         /**
          * Навигация между страницами SPA
          * @param {string} pageId - идентификатор страницы ('rules', 'admins', 'purge', 'forms')
@@ -704,3 +759,4 @@ main .glass-card:hover{border-color:rgba(0,210,255,.4);box-shadow:none;transform
     </script>
 </body>
 </html>
+```[cite: 3]
